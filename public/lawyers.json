@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Awlad Hossain",
+    "specialty": "Criminal Expert",
+    "experience": "5+ Years Experience",
+    "license": "BD 12451254",
+    "image": "https://i.ibb.co.com/N64G6fKm/image001-1024x681-2502081740384.jpg",
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "fee": 3000
+  },
+  {
+    "id": 2,
+    "name": "Sabina Yasmin",
+    "specialty": "Family Law Specialist",
+    "experience": "8+ Years Experience",
+    "license": "BD 11782345",
+    "image": "https://i.ibb.co.com/Q378S32K/beautiful-asian-businesswoman-is-on-video-call-wit-2023-03-28-20-05-51-utc-scaled.jpg",
+    "availability": ["Tuesday", "Thursday", "Saturday"],
+    "fee": 3500
+  },
+  {
+    "id": 3,
+    "name": "Tanvir Rahman",
+    "specialty": "Corporate Law Expert",
+    "experience": "6+ Years Experience",
+    "license": "BD 11049876",
+    "image": "https://i.ibb.co.com/672Lm9qk/360-F-487054706-r-Rh-Ru-Ku-P0pi56-WS17h-IPfu1j-WLTDq89y.jpg",
+    "availability": ["Sunday", "Wednesday", "Friday"],
+    "fee": 4000
+  },
+  {
+    "id": 4,
+    "name": "Fatema Akter",
+    "specialty": "Immigration Lawyer",
+    "experience": "7+ Years Experience",
+    "license": "BD 11451245",
+    "image": "https://i.ibb.co.com/c7ZxFs6/karuna-nundy.jpg",
+    "availability": ["Monday", "Thursday"],
+    "fee": 2700
+  },
+  {
+    "id": 5,
+    "name": "Mehedi Hasan",
+    "specialty": "Civil Rights Attorney",
+    "experience": "10+ Years Experience",
+    "license": "BD 10873212",
+    "image": "https://i.ibb.co.com/8DPKzYbS/348s.jpg",
+    "availability": ["Wednesday", "Saturday"],
+    "fee": 5000
+  },
+  {
+    "id": 6,
+    "name": "Rina Sultana",
+    "specialty": "Divorce Specialist",
+    "experience": "9+ Years Experience",
+    "license": "BD 12345678",
+    "image": "https://i.ibb.co.com/JFwpk7pB/Lawyer-in-Calgary-Charles-Osuji.webp",
+    "availability": ["Tuesday", "Friday"],
+    "fee": 3600
+  },
+  {
+    "id": 7,
+    "name": "Asif Mahmud",
+    "specialty": "Tax Law Consultant",
+    "experience": "4+ Years Experience",
+    "license": "BD 11224567",
+    "image": "https://i.ibb.co.com/21WMh7Wy/images-1.jpg",
+    "availability": ["Monday", "Thursday", "Saturday"],
+    "fee": 2200
+  },
+  {
+    "id": 8,
+    "name": "Farzana Karim",
+    "specialty": "Medical Malpractice Expert",
+    "experience": "6+ Years Experience",
+    "license": "BD 10456789",
+    "image": "https://i.ibb.co.com/FLJGCQGs/360-F-69906272-95xq-HEp-Dg-ZTq2-MUBHKMUt-O4v-B3uy-Ix-HI.jpg",
+    "availability": ["Tuesday", "Thursday"],
+    "fee": 3800
+  },
+  {
+    "id": 9,
+    "name": "Nazmul Huda",
+    "specialty": "Real Estate Lawyer",
+    "experience": "11+ Years Experience",
+    "license": "BD 12312345",
+    "image": "https://i.ibb.co.com/wZpgwNfG/lawyer-thinking-in-the-law-library-EF534-W.jpg",
+    "availability": ["Sunday", "Wednesday"],
+    "fee": 4200
+  },
+  {
+    "id": 10,
+    "name": "Shamima Nasrin",
+    "specialty": "Intellectual Property Law",
+    "experience": "5+ Years Experience",
+    "license": "BD 11559987",
+    "image": "https://i.ibb.co.com/xK78QFBR/360-F-157631844-SCM8u-Fh-Zf1zma-Ms-UTo-Q4nfs0yl-KTKStd.jpg",
+    "availability": ["Monday", "Friday"],
+    "fee": 3000
+  },
+  {
+    "id": 11,
+    "name": "Khaled Munna",
+    "specialty": "Bankruptcy Specialist",
+    "experience": "6+ Years Experience",
+    "license": "BD 11001122",
+    "image": "https://i.ibb.co.com/Ng5nf3wV/a-male-lawyer-stands-confidently-in-the-courtroom-a-portrait-capturing-his-professionalism-and-dedic.jpg",
+    "availability": ["Tuesday", "Thursday"],
+    "fee": 3100
+  },
+  {
+    "id": 12,
+    "name": "Monira Islam",
+    "specialty": "Child Custody Lawyer",
+    "experience": "7+ Years Experience",
+    "license": "BD 11122334",
+    "image": "https://i.ibb.co.com/ymRZ5DPw/60056-directory.jpg",
+    "availability": ["Wednesday", "Saturday"],
+    "fee": 3400
+  },
+  {
+    "id": 13,
+    "name": "Rakib Hasan",
+    "specialty": "Employment Law Expert",
+    "experience": "4+ Years Experience",
+    "license": "BD 10998877",
+    "image": "https://i.ibb.co.com/JWjhqfVp/General-Corporate-General-Commercial-Law-Advisory-In-India-1280x905.jpg",
+    "availability": ["Monday", "Thursday"],
+    "fee": 2000
+  },
+  {
+    "id": 14,
+    "name": "Taslima Begum",
+    "specialty": "Constitutional Lawyer",
+    "experience": "10+ Years Experience",
+    "license": "BD 11334455",
+    "image": "https://i.ibb.co.com/pB1fCkXy/istockphoto-1326920136-612x612.jpg",
+    "availability": ["Sunday", "Tuesday", "Friday"],
+    "fee": 4700
+  },
+  {
+    "id": 15,
+    "name": "Hafiz Uddin",
+    "specialty": "Environmental Law Specialist",
+    "experience": "9+ Years Experience",
+    "license": "BD 11778899",
+    "image": "https://i.ibb.co.com/RpdCvJqv/istockphoto-1303428062-612x612.jpg",
+    "availability": ["Wednesday", "Saturday"],
+    "fee": 3800
+  },
+  {
+    "id": 16,
+    "name": "Jannatul Ferdous",
+    "specialty": "Cybercrime Legal Consultant",
+    "experience": "6+ Years Experience",
+    "license": "BD 12000011",
+    "image": "https://i.ibb.co.com/XZPmSkgZ/istockphoto-1587604256-612x612.jpg",
+    "availability": ["Monday", "Thursday"],
+    "fee": 3100
+  },
+  {
+    "id": 17,
+    "name": "Mizanur Rahman",
+    "specialty": "International Trade Law",
+    "experience": "8+ Years Experience",
+    "license": "BD 11099877",
+    "image": "https://i.ibb.co.com/Z1NjxzKq/360-F-295967926-T2n-Unmh-Qc00dwwp3-Ksv-JSPHMP2xhekry.jpg",
+    "availability": ["Tuesday", "Friday"],
+    "fee": 4300
+  },
+  {
+    "id": 18,
+    "name": "Nilufa Yasmin",
+    "specialty": "Education Law",
+    "experience": "5+ Years Experience",
+    "license": "BD 10111122",
+    "image": "https://i.ibb.co.com/GgBJ312/1734748657307.jpg",
+    "availability": ["Wednesday", "Sunday"],
+    "fee": 2900
+  }
+]
