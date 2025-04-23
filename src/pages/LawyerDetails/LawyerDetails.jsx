@@ -47,7 +47,7 @@ const LawyerDetails = () => {
       </div>
 
       <div className="my-8">
-        <div className="bg-white border border-gray-200 rounded-xl shadow p-4 flex items-center gap-4 ">
+        <div className="bg-white border flex flex-col md:flex-row  border-gray-200 rounded-xl shadow p-4 items-center gap-4 ">
           {/* Image */}
           <div className=" h-60 w-70 rounded overflow-hidden border border-gray-300 flex-shrink-0">
             <img
