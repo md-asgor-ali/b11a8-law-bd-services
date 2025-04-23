@@ -2,7 +2,6 @@ import React from "react";
 import { NavLink, useLoaderData, useNavigate, useParams } from "react-router";
 import { CgDanger } from "react-icons/cg";
 import { ToastContainer, toast } from 'react-toastify';
-import Lawyer from './../Lawyer/Lawyer';
 import InvalidPage from "../InvalidPage/InvalidPage";
 
 const LawyerDetails = () => {
@@ -13,7 +12,7 @@ const LawyerDetails = () => {
   const singleLawyer = data.find((single) => single.id === parseInt(id));
 
   if (!singleLawyer) {
-    return <InvalidPage singleLawyer={singleLawyer}/>
+    return <InvalidPage id={id}/>
   }
 
   const handleBookings =() => {
