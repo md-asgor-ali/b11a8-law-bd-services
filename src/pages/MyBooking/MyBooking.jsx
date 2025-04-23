@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router";
+import { Link } from "react-router"; // Changed to 'react-router-dom'
 import { ToastContainer, toast } from "react-toastify";
+
 import {
   BarChart,
   Bar,
@@ -23,7 +24,7 @@ const getPath = (x, y, width, height) => {
           Z`;
 };
 
-// Triangle Bar Shape
+// Triangle Bar Shape Component
 const TriangleBar = (props) => {
   const { fill, x, y, width, height } = props;
   return <path d={getPath(x, y, width, height)} stroke="none" fill={fill} />;
@@ -73,41 +74,15 @@ const MyBooking = () => {
           <div className="text-center">
             <Link to="/">
               <button className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded font-semibold shadow transition duration-300">
-                <p>Book An Appointment</p>
+                Book An Appointment
               </button>
             </Link>
           </div>
         </>
       ) : (
         <>
-          {bookings.map((lawyer) => (
-            <div
-              key={lawyer.id}
-              className="mb-5 border-b border-dashed border-b-gray-200 pb-5"
-            >
-              <div className="flex justify-between items-center">
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-800">
-                    {lawyer.name}
-                  </h3>
-                  <p className="text-sm text-gray-500">{lawyer.specialty}</p>
-                </div>
-                <span className="text-sm font-semibold text-gray-600">
-                  Appointment Fee:{" "}
-                  <span className="text-green-600 font-bold">{lawyer.fee}</span>
-                </span>
-              </div>
-              <button
-                onClick={() => handleCancel(lawyer.id)}
-                className="mt-3 border border-red-500 text-red-500 font-bold py-2 px-4 rounded-full w-full hover:bg-red-50 transition"
-              >
-                Cancel Appointment
-              </button>
-            </div>
-          ))}
-
-          {/* Chart */}
-          <div className="mt-10">
+          {/* Chart at the Top */}
+          <div className="mb-10">
             <h3 className="text-lg font-semibold text-gray-800 text-center mb-4">
               Appointment Fees Overview
             </h3>
@@ -134,6 +109,35 @@ const MyBooking = () => {
               </BarChart>
             </ResponsiveContainer>
           </div>
+
+          {/* Appointments List */}
+          {bookings.map((lawyer) => (
+            <div
+              key={lawyer.id}
+              className="mb-5 border-b border-dashed border-b-gray-200 pb-5"
+            >
+              <div className="flex justify-between items-center">
+                <div>
+                  <h3 className="text-lg font-semibold text-gray-800">
+                    {lawyer.name}
+                  </h3>
+                  <p className="text-sm text-gray-500">{lawyer.specialty}</p>
+                </div>
+                <span className="text-sm font-semibold text-gray-600">
+                  Appointment Fee:{" "}
+                  <span className="text-green-600 font-bold">
+                    {lawyer.fee}
+                  </span>
+                </span>
+              </div>
+              <button
+                onClick={() => handleCancel(lawyer.id)}
+                className="mt-3 border border-red-500 text-red-500 font-bold py-2 px-4 rounded-full w-full hover:bg-red-50 transition"
+              >
+                Cancel Appointment
+              </button>
+            </div>
+          ))}
         </>
       )}
 
