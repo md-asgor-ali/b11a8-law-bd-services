@@ -30,7 +30,8 @@ const Lawyer = ({ lawyer }) => {
         <p className="text-sm text-gray-600">{lawyer.specialty}</p>
 
         {/* License */}
-        <p className="text-xs text-gray-500 mt-1">
+        <p className="text-xs text-gray-500 mt-1 flex items-center gap-1">
+          <span className="text-sm">&reg;</span>
           License No: {lawyer.license}
         </p>
 

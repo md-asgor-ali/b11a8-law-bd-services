@@ -76,7 +76,7 @@ const Footer = () => {
             <FaXTwitter size={20} />
           </a>
 
-          <a href="#" className="text-blue-500 hover:text-blue-300">
+          <a href="https://www.linkedin.com/" target="_blank" className="text-blue-500 hover:text-blue-300">
             <FaLinkedinIn size={20} />
           </a>
           <a href="https://www.youtube.com/" target="_blank" className="text-red-600 hover:text-red-400">

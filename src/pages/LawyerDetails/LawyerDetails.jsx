@@ -1,22 +1,22 @@
 import React from "react";
 import { NavLink, useLoaderData, useNavigate, useParams } from "react-router";
 import { CgDanger } from "react-icons/cg";
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer, toast } from "react-toastify";
 import InvalidPage from "../InvalidPage/InvalidPage";
 
 const LawyerDetails = () => {
   const data = useLoaderData();
   const { id } = useParams();
-  const navigate = useNavigate(); 
-  
+  const navigate = useNavigate();
+
   const singleLawyer = data.find((single) => single.id === parseInt(id));
 
   if (!singleLawyer) {
-    return <InvalidPage id={id}/>
+    return <InvalidPage id={id} />;
   }
 
-  const handleBookings =() => {
-    const existingBookings = JSON.parse(localStorage.getItem('bookings')) || [];
+  const handleBookings = () => {
+    const existingBookings = JSON.parse(localStorage.getItem("bookings")) || [];
 
     const alreadyBooked = existingBookings.find(
       (booking) => booking.id === singleLawyer.id
@@ -25,25 +25,24 @@ const LawyerDetails = () => {
     if (alreadyBooked) {
       toast.error(`You have already booked ${singleLawyer.name}`);
     } else {
-      const updatedBookings = [... existingBookings, singleLawyer];
-      localStorage.setItem('bookings', JSON.stringify(updatedBookings));
+      const updatedBookings = [...existingBookings, singleLawyer];
+      localStorage.setItem("bookings", JSON.stringify(updatedBookings));
 
       toast.success(`Successfully booked ${singleLawyer.name}`);
       setTimeout(() => {
         navigate("/my-Booking");
       }, 1500); // wait 1.5 seconds
-
     }
-
-  }
-  
+  };
 
   return (
     <div className="container mx-auto py-6">
       <div className="bg-gray-100 rounded-lg p-4 text-center">
         <h2 className="text-2xl font-bold mb-2">Lawyer’s Profile Details</h2>
         <p className="text-gray-600">
-        A dedicated legal professional committed to providing clients with insightful counsel and strong representation. Offers experience in various areas of law and a pragmatic approach to each case.
+          A dedicated legal professional committed to providing clients with
+          insightful counsel and strong representation. Offers experience in
+          various areas of law and a pragmatic approach to each case.
         </p>
       </div>
 
@@ -75,7 +74,8 @@ const LawyerDetails = () => {
 
             {/* License */}
             <p className="text-xs text-gray-500 mt-1">
-              License No: {singleLawyer.license}
+              <span className="mr-1">&reg;</span>License No:{" "}
+              {singleLawyer.license}
             </p>
 
             <p className="my-2 flex items-center gap-2 flex-wrap">
@@ -115,14 +115,19 @@ const LawyerDetails = () => {
         <div className="bg-yellow-100 text-yellow-700 border border-yellow-200 rounded-md p-3 mb-4 text-sm">
           <p className="flex ">
             <CgDanger size={20} />
-            Discover the qualifications and accomplishments of our dedicated lawyers.  We are committed to providing top-tier legal services, and our profiles showcase the diverse skills and backgrounds of our team.  Find the perfect attorney to advocate for you.
+            Discover the qualifications and accomplishments of our dedicated
+            lawyers. We are committed to providing top-tier legal services, and
+            our profiles showcase the diverse skills and backgrounds of our
+            team. Find the perfect attorney to advocate for you.
           </p>
         </div>
-        
-          <button onClick={handleBookings} className="bg-green-500 hover:bg-green-700 text-white font-bold py-3 rounded-full w-full">
-            Book Appointment Now toast
-          </button>
-        
+
+        <button
+          onClick={handleBookings}
+          className="bg-green-500 hover:bg-green-700 text-white font-bold py-3 rounded-full w-full"
+        >
+          Book Appointment Now toast
+        </button>
       </div>
       <ToastContainer />
     </div>
