@@ -19,6 +19,7 @@ import LawyerDetails from '../pages/LawyerDetails/LawyerDetails';
       path: "/",
       element: <Root/>,
       errorElement:<ErrorPage/>,
+      hydrateFallbackElement: <h1>loading....</h1>,
       children: [
         {
             index: true,
