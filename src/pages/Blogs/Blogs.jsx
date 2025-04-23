@@ -1,5 +1,5 @@
 import React from "react";
-import { useLoaderData } from "react-router"; // use "react-router-dom" not "react-router"
+import { useLoaderData } from "react-router";  
 
 const Blogs = () => {
   const blogs = useLoaderData();
