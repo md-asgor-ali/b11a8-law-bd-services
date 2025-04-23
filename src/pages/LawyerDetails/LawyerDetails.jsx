@@ -31,7 +31,7 @@ const LawyerDetails = () => {
       toast.success(`Successfully booked ${singleLawyer.name}`);
       setTimeout(() => {
         navigate("/my-Booking");
-      }, 1500); // wait 1.5 seconds
+      }, 1500); 
     }
   };
 
