@@ -38,9 +38,7 @@ const LawyerDetails = () => {
       <div className="bg-gray-100 rounded-lg p-4 text-center">
         <h2 className="text-2xl font-bold mb-2">Lawyer’s Profile Details</h2>
         <p className="text-gray-600">
-          Lorem ipsum dolor sit amet consectetur. Sit enim blandit orci tortor
-          amet ut. Suscipit sed est fermentum magna. Quis vitae tempus facilisis
-          turpis imperdiet mattis donec dignissim volutpat.
+        A dedicated legal professional committed to providing clients with insightful counsel and strong representation. Offers experience in various areas of law and a pragmatic approach to each case.
         </p>
       </div>
 

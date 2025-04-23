@@ -12,6 +12,7 @@ import MyBooking from '../pages/MyBooking/MyBooking';
 import Blogs from '../pages/Blogs/Blogs';
 import ContactUs from '../pages/ContactUs/ContactUs';
 import LawyerDetails from '../pages/LawyerDetails/LawyerDetails';
+
   
   export const router = createBrowserRouter([
     {
@@ -45,7 +46,8 @@ import LawyerDetails from '../pages/LawyerDetails/LawyerDetails';
           path:'/lawyer-details/:id',
           loader:()=>fetch('/lawyers.json'),
           Component: LawyerDetails,
-        }
+        },
+        
       ]
     },
   ]);
