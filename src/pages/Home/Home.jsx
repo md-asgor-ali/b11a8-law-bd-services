@@ -6,7 +6,7 @@ import LawServices from '../../components/LawServices/LawServices';
 
 const Home = () => {
     const data = useLoaderData();
-    console.log(data);
+    // console.log(data);
     return (
         <div>
             <Banner></Banner>
